@@ -442,6 +442,10 @@
             "named": true
           },
           {
+            "type": "postfix_operator",
+            "named": true
+          },
+          {
             "type": "prefix_operator",
             "named": true
           },
@@ -633,6 +637,10 @@
   },
   {
     "type": "open_list",
+    "named": true
+  },
+  {
+    "type": "postfix_operator",
     "named": true
   },
   {
