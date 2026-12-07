@@ -627,3 +627,49 @@ furniture(table).
         (atom))
       (close))
     (end)))
+
+===============================
+Date and time postfix operators
+===============================
+
+later(Date0, Date) :- date_add(Date0, 7 days, Date).
+unit(days).
+
+---
+
+(source_file
+  (clause_term
+    (operator_notation
+      (functional_notation
+        (atom)
+        (open_ct)
+        (arg_list
+          (variable_term)
+          (arg_list_separator
+            (comma))
+          (variable_term))
+        (close))
+      (binary_operator)
+      (functional_notation
+        (atom)
+        (open_ct)
+        (arg_list
+          (variable_term)
+          (arg_list_separator
+            (comma))
+          (operator_notation
+            (integer)
+            (postfix_operator))
+          (arg_list_separator
+            (comma))
+          (variable_term))
+        (close)))
+    (end))
+  (clause_term
+    (functional_notation
+      (atom)
+      (open_ct)
+      (arg_list
+        (atom))
+      (close))
+    (end)))

@@ -688,6 +688,14 @@ module.exports = grammar({
             $._term,
           ),
         ),
+        // 50 xf: days months weeks years hours mins secs (the date_time pack)
+        prec.left(
+          1151,
+          seq(
+            $._term,
+            field(fields.operator, alias(/days|months|weeks|years|hours|mins|secs/, $.postfix_operator)),
+          ),
+        ),
       ),
     // 6.3.5 Compound terms - list notation
     list_notation: $ =>

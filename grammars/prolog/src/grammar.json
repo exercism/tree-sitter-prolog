@@ -1534,6 +1534,32 @@
               }
             ]
           }
+        },
+        {
+          "type": "PREC_LEFT",
+          "value": 1151,
+          "content": {
+            "type": "SEQ",
+            "members": [
+              {
+                "type": "SYMBOL",
+                "name": "_term"
+              },
+              {
+                "type": "FIELD",
+                "name": "operator",
+                "content": {
+                  "type": "ALIAS",
+                  "content": {
+                    "type": "PATTERN",
+                    "value": "days|months|weeks|years|hours|mins|secs"
+                  },
+                  "named": true,
+                  "value": "postfix_operator"
+                }
+              }
+            ]
+          }
         }
       ]
     },
